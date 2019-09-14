@@ -1,12 +1,3 @@
----
-title: "Virtual Thermostat"
-description: "Turn Home Assistant into a thermostat"
-logo: home-assistant.png
-ha_category:
-  - Climate
-ha_iot_class: Local Polling
----
-
 The `virtual_thermostat` climate platform is a thermostat implemented in Home Assistant. It uses a sensor and a switch connected to a heater or air conditioning under the hood. When in heater mode, if the measured temperature is cooler than the target temperature, the heater will be turned on and turned off when the required temperature is reached. When in air conditioning mode, if the measured temperature is hotter than the target temperature, the air conditioning will be turned on and turned off when required temperature is reached. One Virtual Thermostat entity can only control one switch. If you need to activate two switches, one for a heater and one for an air conditioner, you will need two Virtual Thermostat entities.
 
 In the event of the sensor device becoming unavailable, or optionally not updating for a configurable period of time, `virtual_thermostat` will turn off the switch. This is to prevent the heating running continuously in the event of a sensor malfunctioning (something that happened to me).
