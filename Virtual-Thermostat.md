@@ -13,7 +13,7 @@ climate:
     target_sensor: sensor.study_temperature
 ```
 
-{% configuration %}
+## CONFIGURATION VARIABLES
 name:
   description: Name of thermostat.
   required: true
