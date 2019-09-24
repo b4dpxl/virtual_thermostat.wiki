@@ -65,6 +65,11 @@ false
 
 Set a minimum amount of time that the switch specified in the *heater* option must be in its current state prior to being switched either off or on.
 
+### min_cycle_switch
+(string) (Optional)
+
+`entity_id` for an alternative switch to check for the minimum cycle duration; default to the `heater`. Must be a toggle device. Useful if the `heater` indirectly controls another device, e.g. if the `heater` is one of several `virtual_thermostat` radiator valves which trigger a boiler to turn on via an automation.
+
 ### cold_tolerance
 (float) (Optional)
 
@@ -130,6 +135,7 @@ climate:
     hot_tolerance: 0
     min_cycle_duration:
       seconds: 5
+    min_cycle_switch: switch.boiler
     keep_alive:
       minutes: 3
     sensor_timeout:
